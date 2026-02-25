@@ -109,6 +109,13 @@ curl -X GET "http://localhost:5000/deliverable?type=architecture&business_proble
 3. **Run the Flask app**
    ```bash
    python api.py
+Generate Architecture deliverable document and share the downloadable output link in word, pdf and .md format for
+curl -X GET http://localhost:5000/deliverable?type=architecture&business_problem=retail&tech_stack=Azure%20and%20Databricks&time_constraint=3%20months&resource_constraints=limited%20budget
+
+python api.py
+Open cmd and give curl command
+Python -m streamlit run streamlit_app.py
+
    ```
 4. **Test endpoints** using curl, Postman, or your frontend.
 
